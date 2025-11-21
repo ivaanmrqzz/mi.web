@@ -1,0 +1,10 @@
+.form {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(238, 241, 241);
+    padding: 10px;
+}
+
+body {
+    background-color: rgb(238, 241, 241);
+}

@@ -1,0 +1,48 @@
+body {
+    background-color: rgb(41, 41, 37);
+}
+
+
+
+.cabecera {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(94, 184, 184);
+    padding: 10px;
+}
+
+.cabecera a {
+  color: white;
+  border-radius: 3px;
+}
+
+.sobremi{
+    justify-content: space-around;
+    background-color: rgb(216, 223, 223);
+    padding: 10px;
+}
+
+.proyectos{
+    justify-content: space-around;
+    background-color: rgb(231, 238, 238);
+    padding: 10px;
+}
+
+.habilidades{
+    justify-content: space-around;
+    background-color: rgb(228, 231, 231);
+    padding: 10px;
+}
+
+.contacto{
+    display: flex;
+    background-color: rgb(229, 235, 235);
+    padding: 10px;
+}
+
+.pie{
+    display: flex;
+    justify-content: right;
+    background-color: rgb(238, 241, 241);
+    padding: 10px;
+}
